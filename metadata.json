@@ -1,0 +1,6 @@
+{
+  "name": "LowKey AI",
+  "description": "AI command center featuring a streaming Gemini chatbot and multi-clip video generator studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

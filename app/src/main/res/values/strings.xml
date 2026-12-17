@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">LowKey AI</string>
+    <string name="brand_subtitle">4.0 COMMAND CENTER</string>
+    <string name="firebase_notice_banner">Sample AI Mode: Live Gemini chat &amp; prompt intelligence require Firebase AI Logic.</string>
+    <string name="video_api_notice_banner">Cloud Video API requires VIDEO_API_KEY and VIDEO_API_BASE_URL in AI Studio Secrets.</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_studio">Video Studio</string>
+    <string name="nav_vault">Vault</string>
+    <string name="command_input_hint">Message LowKey AI or type VIDEO: prompt | 15</string>
+    <string name="studio_prompt_hint">Describe your scene (e.g., A futuristic chess match in neon rain)</string>
+    <string name="clear_chat">Clear chat</string>
+    <string name="generate_video">Render &amp; Stitch Video</string>
+    <string name="share_video">Share MP4</string>
+    <string name="delete_project">Delete project</string>
+</resources>
